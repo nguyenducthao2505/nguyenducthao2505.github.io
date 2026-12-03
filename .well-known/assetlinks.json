@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nguyenducthao2505.bevuihoctoan",
+    "sha256_cert_fingerprints": ["20:B8:F3:BF:3A:D6:19:49:54:99:DB:CA:A0:A8:20:91:BC:4A:2D:A2:7D:E6:6F:BE:01:6B:EE:7A:2C:65:8C:CE"]
+  }
+}]
